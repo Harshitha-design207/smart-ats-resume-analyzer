@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+    <h2>Resume Analysis Result</h2>
+
+    <p><strong>Selected Role:</strong> {{ role }}</p>
+    <p><strong>Match Percentage:</strong> {{ match }}%</p>
+    <p><strong>Resume Grade:</strong> {{ grade }}</p>
+
+    <h3>Matched Skills:</h3>
+    <ul>
+        {% for skill in matched %}
+        <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Missing Skills:</h3>
+    <ul>
+        {% for skill in missing %}
+        <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+
+    <br>
+    <a href="/">Go Back</a>
+</body>
+</html>
